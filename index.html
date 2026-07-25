@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chez Mama Rose — Restaurant Africain Authentique | Paris 19e</title>
+    <meta name="description" content="Chez Mama Rose, restaurant africain authentique à Paris 19e. Thieb, Yassa, Mafé, Alloco — cuisine maison, produits frais, saveurs du pays. Réservation & commande WhatsApp.">
+    <meta name="keywords" content="restaurant africain Paris, cuisine africaine, thieb, yassa, mafé, alloco, poisson braisé, Paris 19e">
+    <meta property="og:title" content="Chez Mama Rose — Restaurant Africain à Paris 19e">
+    <meta property="og:description" content="La vraie cuisine africaine au cœur de Paris. Commandez sur WhatsApp !">
+    <meta property="og:image" content="images/hero-bg.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ========== BANDE SUPÉRIEURE (infos rapides) ========== -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <span><i class="fas fa-map-marker-alt"></i> 45 Rue de la Chapelle, Paris 19e</span>
+            <span class="top-bar-sep">•</span>
+            <span><i class="fas fa-clock"></i> 7j/7 — 11h à 23h</span>
+            <span class="top-bar-sep">•</span>
+            <a href="tel:+33XXXXXXXXX"><i class="fas fa-phone-alt"></i> 01 XX XX XX XX</a>
+        </div>
+    </div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#accueil" class="nav-brand">
+                <img src="images/logo.png" alt="Chez Mama Rose" class="nav-logo-img">
+                <div class="nav-brand-text">
+                    <span class="brand-name">Mama Rose</span>
+                    <span class="brand-sub">Cuisine Africaine</span>
+                </div>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link active" data-text="Accueil">Accueil</a></li>
+                <li><a href="#carte" class="nav-link" data-text="La Carte">La Carte</a></li>
+                <li><a href="#histoire" class="nav-link" data-text="Notre Histoire">Notre Histoire</a></li>
+                <li><a href="#avis" class="nav-link" data-text="Avis">Avis</a></li>
+                <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/33XXXXXXXXX" target="_blank" class="nav-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Réserver</span>
+                </a>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span class="ham-line"></span>
+                <span class="ham-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Overlay mobile -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+
+    <!-- ========== HERO — Accueil ========== -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg">
+            <img src="images/hero-bg.jpg" alt="" aria-hidden="true">
+        </div>
+        <div class="hero-grain"></div>
+        <div class="hero-inner">
+            <div class="hero-left">
+                <div class="hero-tag">
+                    <span class="tag-dot"></span>
+                    Restaurant Africain — Paris 19e
+                </div>
+                <h1>
+                    <span class="h1-line">Le vrai goût</span>
+                    <span class="h1-line h1-accent">de l'Afrique</span>
+                    <span class="h1-line h1-small">sans quitter Paris.</span>
+                </h1>
+                <p class="hero-desc">
+                    Du Thieb au Poulet Yassa, en passant par le Mafé — chaque plat est une invitation au voyage, préparé avec amour et les recettes de nos mamans.
+                </p>
+                <div class="hero-ctas">
+                    <a href="https://wa.me/33XXXXXXXXX?text=Bonjour, je voudrais réserver une table chez Mama Rose" target="_blank" class="cta-main">
+                        <span class="cta-icon"><i class="fab fa-whatsapp"></i></span>
+                        <span class="cta-text">
+                            <strong>Réserver une table</strong>
+                            <small>ou commander à emporter</small>
+                        </span>
+                    </a>
+                    <a href="#carte" class="cta-ghost">
+                        Découvrir la carte <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-card hero-card-1">
+                    <img src="images/thieb.jpg" alt="Thieboudienne">
+                    <div class="hero-card-label">Thieb Sénégalais</div>
+                </div>
+                <div class="hero-card hero-card-2">
+                    <img src="images/yassa.jpg" alt="Poulet Yassa">
+                    <div class="hero-card-label">Poulet Yassa</div>
+                </div>
+                <div class="hero-card hero-card-3">
+                    <img src="images/mafe.jpg" alt="Mafé">
+                    <div class="hero-card-label">Mafé</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+
+    <!-- ========== BANDEAU DÉFILANT ========== -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>Thieb Sénégalais ✦ Poulet Yassa ✦ Mafé ✦ Alloco ✦ Poisson Braisé ✦ Bissap ✦ Gingembre ✦ Bouye ✦ Cuisine Maison ✦ Produits Frais ✦ Saveurs d'Afrique ✦&nbsp;</span>
+            <span>Thieb Sénégalais ✦ Poulet Yassa ✦ Mafé ✦ Alloco ✦ Poisson Braisé ✦ Bissap ✦ Gingembre ✦ Bouye ✦ Cuisine Maison ✦ Produits Frais ✦ Saveurs d'Afrique ✦&nbsp;</span>
+        </div>
+    </div>
+
+
+    <!-- ========== NOS VALEURS ========== -->
+    <section class="values">
+        <div class="container">
+            <div class="values-grid">
+                <div class="value-item">
+                    <div class="value-num">01</div>
+                    <h3>Fait Maison</h3>
+                    <p>Chaque plat est cuisiné sur place, à la commande, avec des recettes familiales transmises depuis des générations.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-num">02</div>
+                    <h3>Produits Frais</h3>
+                    <p>Nos ingrédients sont sélectionnés chaque matin. Pas de surgelé, pas de conserves — que du frais.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-num">03</div>
+                    <h3>Générosité</h3>
+                    <p>Chez nous, les portions sont comme l'hospitalité africaine : sans limites. On ne repart jamais le ventre vide.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-num">04</div>
+                    <h3>Convivialité</h3>
+                    <p>Plus qu'un restaurant, c'est une maison. On vous accueille comme de la famille.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== LA CARTE (MENU) ========== -->
+    <section class="carte" id="carte">
+        <div class="container">
+            <div class="section-intro">
+                <span class="intro-label">La Carte</span>
+                <h2 class="section-heading">Nos plats<br><em>signature</em></h2>
+                <p class="intro-text">Chaque recette raconte une histoire. Celle de nos grands-mères, de nos marchés, de nos épices.</p>
+            </div>
+
+            <!-- PLAT 1 — Layout gauche -->
+            <div class="plat-row">
+                <div class="plat-visual">
+                    <div class="plat-img-wrap">
+                        <img src="images/thieb.jpg" alt="Thieb Sénégalais — riz au poisson et légumes" loading="lazy">
+                    </div>
+                    <div class="plat-badge">Le classique</div>
+                </div>
+                <div class="plat-details">
+                    <span class="plat-number">— 01</span>
+                    <h3 class="plat-name">Thieb Sénégalais</h3>
+                    <p class="plat-desc">Le roi des plats sénégalais. Riz parfumé au poisson, mijoté lentement avec légumes du marché, tomate concentrée et épices secrètes de Mama Rose. Un voyage direct pour Dakar.</p>
+                    <div class="plat-meta">
+                        <span class="plat-price">16 €</span>
+                        <span class="plat-tag">🌶🌶 Moyennement épicé</span>
+                    </div>
+                    <a href="https://wa.me/33XXXXXXXXX?text=Bonjour, je voudrais commander un Thieb Sénégalais" target="_blank" class="plat-cta">
+                        Commander ce plat <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PLAT 2 — Layout droite -->
+            <div class="plat-row plat-row-reverse">
+                <div class="plat-visual">
+                    <div class="plat-img-wrap">
+                        <img src="images/yassa.jpg" alt="Poulet Yassa — poulet mariné aux oignons" loading="lazy">
+                    </div>
+                    <div class="plat-badge">Coup de cœur</div>
+                </div>
+                <div class="plat-details">
+                    <span class="plat-number">— 02</span>
+                    <h3 class="plat-name">Poulet Yassa</h3>
+                    <p class="plat-desc">Poulet longuement mariné au citron et à la moutarde, nappé d'oignons confits fondants. Servi avec un riz blanc parfumé. Le plat qui fait l'unanimité à chaque tablée.</p>
+                    <div class="plat-meta">
+                        <span class="plat-price">15 €</span>
+                        <span class="plat-tag">🌶 Doux</span>
+                    </div>
+                    <a href="https://wa.me/33XXXXXXXXX?text=Bonjour, je voudrais commander un Poulet Yassa" target="_blank" class="plat-cta">
+                        Commander ce plat <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PLAT 3 — Layout gauche -->
+            <div class="plat-row">
+                <div class="plat-visual">
+                    <div class="plat-img-wrap">
+                        <img src="images/mafe.jpg" alt="Mafé — sauce arachide" loading="lazy">
+                    </div>
+                    <div class="plat-badge">Réconfortant</div>
+                </div>
+                <div class="plat-details">
+                    <span class="plat-number">— 03</span>
+                    <h3 class="plat-name">Mafé</h3>
+                    <p class="plat-desc">Une sauce onctueuse à la pâte d'arachide, avec des morceaux de bœuf tendres qui fondent en bouche. Accompagné de riz blanc. Le plat comfort food par excellence.</p>
+                    <div class="plat-meta">
+                        <span class="plat-price">16 €</span>
+                        <span class="plat-tag">🌶🌶 Moyennement épicé</span>
+                    </div>
+                    <a href="https://wa.me/33XXXXXXXXX?text=Bonjour, je voudrais commander un Mafé" target="_blank" class="plat-cta">
+                        Commander ce plat <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PLAT 4 — Layout droite -->
+            <div class="plat-row plat-row-reverse">
+                <div class="plat-visual">
+                    <div class="plat-img-wrap">
+                        <img src="images/poisson.jpg" alt="Poisson braisé aux épices" loading="lazy">
+                    </div>
+                    <div class="plat-badge">Best-seller</div>
+                </div>
+                <div class="plat-details">
+                    <span class="plat-number">— 04</span>
+                    <h3 class="plat-name">Poisson Braisé</h3>
+                    <p class="plat-desc">Poisson entier grillé à la perfection, mariné dans notre mélange secret d'épices africaines. La peau croustillante, la chair fondante. Accompagné d'attieké ou d'alloco.</p>
+                    <div class="plat-meta">
+                        <span class="plat-price">18 €</span>
+                        <span class="plat-tag">🌶🌶🌶 Relevé</span>
+                    </div>
+                    <a href="https://wa.me/33XXXXXXXXX?text=Bonjour, je voudrais commander un Poisson Braisé" target="_blank" class="plat-cta">
+                        Commander ce plat <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- ========== LES ACCOMPAGNEMENTS & BOISSONS ========== -->
+            <div class="extras-section">
+                <div class="extras-header">
+                    <h3>Et aussi…</h3>
+                </div>
+                <div class="extras-grid">
+                    <div class="extra-card">
+                        <div class="extra-img">
+                            <img src="images/alloco.jpg" alt="Alloco" loading="lazy">
+                        </div>
+                        <div class="extra-body">
+                            <h4>Alloco</h4>
+                            <p>Bananes plantains dorées, croustillantes à l'extérieur, fondantes à l'intérieur.</p>
+                            <div class="extra-bottom">
+                                <span class="extra-price">12 €</span>
+                                <a href="https://wa.me/33XXXXXXXXX?text=Bonjour, je voudrais commander un Alloco" target="_blank" class="extra-order"><i class="fab fa-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="extra-card">
+                        <div class="extra-img">
+                            <img src="images/bissap.jpg" alt="Jus maison" loading="lazy">
+                        </div>
+                        <div class="extra-body">
+                            <h4>Jus Maison</h4>
+                            <p>Bissap, Gingembre ou Bouye — nos jus sont faits maison, chaque matin.</p>
+                            <div class="extra-bottom">
+                                <span class="extra-price">5 €</span>
+                                <a href="https://wa.me/33XXXXXXXXX?text=Bonjour, je voudrais commander des jus maison" target="_blank" class="extra-order"><i class="fab fa-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== NOTRE HISTOIRE ========== -->
+    <section class="story" id="histoire">
+        <div class="story-inner">
+            <div class="story-img-col">
+                <div class="story-img-main">
+                    <img src="images/restaurant-interior.jpg" alt="Intérieur du restaurant Chez Mama Rose" loading="lazy">
+                </div>
+                <div class="story-img-accent">
+                    <img src="images/alloco.jpg" alt="Alloco" loading="lazy">
+                </div>
+            </div>
+            <div class="story-text-col">
+                <span class="intro-label">Notre Histoire</span>
+                <h2 class="section-heading">Plus qu'un restaurant,<br><em>une maison.</em></h2>
+                <p>Mama Rose a commencé à cuisiner pour ses voisins dans un petit appartement du 19e arrondissement. Le bouche-à-oreille a fait le reste.</p>
+                <p>Aujourd'hui, des centaines de Parisiens poussent notre porte chaque semaine pour retrouver les saveurs qui leur rappellent la maison — ou pour les découvrir pour la première fois.</p>
+                <p><strong>Ici, on ne sert pas juste des plats. On partage un morceau d'Afrique.</strong></p>
+                <div class="story-stats">
+                    <div class="story-stat">
+                        <span class="stat-num">1500<small>+</small></span>
+                        <span class="stat-txt">Clients heureux</span>
+                    </div>
+                    <div class="story-stat">
+                        <span class="stat-num">5<small>/5</small></span>
+                        <span class="stat-txt">Sur Google</span>
+                    </div>
+                    <div class="story-stat">
+                        <span class="stat-num">7<small>j/7</small></span>
+                        <span class="stat-txt">Ouvert pour vous</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== TÉMOIGNAGES ========== -->
+    <section class="reviews" id="avis">
+        <div class="container">
+            <div class="section-intro">
+                <span class="intro-label">Avis Clients</span>
+                <h2 class="section-heading">Ce qu'ils disent<br><em>de nous</em></h2>
+            </div>
+
+            <div class="reviews-layout">
+                <!-- Avis 1 — grand -->
+                <div class="review-card review-featured">
+                    <div class="review-quote">"</div>
+                    <p class="review-text">Le meilleur Thieb que j'ai mangé depuis mon arrivée en France. On se croirait à Dakar ! La sauce est parfaite, le poisson fondant… J'y retourne chaque semaine.</p>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-initial" style="background:#D4672A">A</div>
+                        <div>
+                            <strong>Awa D.</strong>
+                            <span>Avis Google — Cliente régulière</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-col">
+                    <!-- Avis 2 -->
+                    <div class="review-card">
+                        <div class="review-quote">"</div>
+                        <p class="review-text">Le Poulet Yassa est exceptionnel. L'accueil est chaleureux et les portions sont généreuses. On se sent vraiment comme en famille.</p>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="review-author">
+                            <div class="author-initial" style="background:#2D5016">J</div>
+                            <div>
+                                <strong>Jean K.</strong>
+                                <span>Avis Google</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Avis 3 -->
+                    <div class="review-card">
+                        <div class="review-quote">"</div>
+                        <p class="review-text">Toute la famille adore cet endroit. Les plats sont toujours délicieux et préparés avec soin. Le Mafé est une tuerie !</p>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="review-author">
+                            <div class="author-initial" style="background:#8B1A1A">F</div>
+                            <div>
+                                <strong>Fatou M.</strong>
+                                <span>Avis Google — Depuis 2 ans</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== BANNIÈRE CTA ========== -->
+    <section class="cta-banner">
+        <div class="cta-banner-inner">
+            <div class="cta-banner-text">
+                <h2>Une envie soudaine ?</h2>
+                <p>Commandez en 2 clics sur WhatsApp.<br>Sur place, à emporter ou en livraison.</p>
+            </div>
+            <a href="https://wa.me/33XXXXXXXXX?text=Bonjour, je voudrais passer une commande chez Mama Rose" target="_blank" class="cta-banner-btn">
+                <i class="fab fa-whatsapp"></i> Commander maintenant
+            </a>
+        </div>
+    </section>
+
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Colonne info -->
+                <div class="contact-info-col">
+                    <span class="intro-label">Contact</span>
+                    <h2 class="section-heading">Venez nous<br><em>rendre visite</em></h2>
+
+                    <div class="contact-block">
+                        <div class="contact-block-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>45 Rue de la Chapelle<br>75019 Paris, France</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-block">
+                        <div class="contact-block-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Lundi — Dimanche<br><strong>11h00 — 23h00</strong><br>Ouvert 7 jours sur 7</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-block">
+                        <div class="contact-block-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p><a href="tel:+33XXXXXXXXX">01 XX XX XX XX</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-block contact-block-wa">
+                        <div class="contact-block-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>Commandez directement</p>
+                            <a href="https://wa.me/33XXXXXXXXX" target="_blank" class="wa-link">
+                                Ouvrir WhatsApp <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Carte -->
+                <div class="contact-map-col">
+                    <div class="map-wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2623.397!2d2.3598!3d48.8908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s45+Rue+de+la+Chapelle+Paris!5e0!3m2!1sfr!2sfr!4v1"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            title="Localisation Chez Mama Rose">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Chez Mama Rose" class="footer-logo">
+                    <div>
+                        <h3>Chez Mama Rose</h3>
+                        <p>La vraie cuisine africaine au cœur de Paris.</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#accueil">Accueil</a>
+                    <a href="#carte">La Carte</a>
+                    <a href="#histoire">Notre Histoire</a>
+                    <a href="#avis">Avis</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Chez Mama Rose — Tous droits réservés</p>
+                <p class="footer-credit">45 Rue de la Chapelle, 75019 Paris</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ========== BOUTON WHATSAPP FLOTTANT ========== -->
+    <a href="https://wa.me/33XXXXXXXXX" target="_blank" class="wa-float" aria-label="Commander sur WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-float-text">Commander</span>
+    </a>
+
+    <!-- ========== BOUTON RETOUR EN HAUT ========== -->
+    <button class="to-top" id="toTop" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
